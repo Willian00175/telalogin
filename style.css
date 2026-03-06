@@ -1,0 +1,67 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.box{
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 1);
+    width: 320px;
+    text-align: center;
+}
+
+h2{
+    margin-bottom: 24px;
+    color: #333;
+
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background: #4f8ef7;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #3a7ae0;
+}
+
+.erro{
+    color: red;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+#tela2{
+    display: none;
+    text-align: center;
+}
+
+#tela2 h1{
+    color: #6b1c68;
+    margin-bottom: 10px;
+}
+
+#tela2 p{
+    color: #555;
+}
